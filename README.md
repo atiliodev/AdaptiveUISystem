@@ -1,10 +1,17 @@
-AdaptiveUISystem
+# AdaptiveUISystem  
 
-🚀 AdaptiveUISystem é um sistema desenvolvido em C# para ajudar na criação de interfaces de usuário adaptativas usando. 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) 
+[![Unity](https://img.shields.io/badge/Engine-Unity-000?logo=unity&logoColor=white)](https://unity.com/) 
+[![Made with C#](https://img.shields.io/badge/Made%20with-C%23-239120?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/) 
+[![Issues](https://img.shields.io/github/issues/atiliodev/AdaptiveUISystem)](https://github.com/atiliodev/AdaptiveUISystem/issues) 
+[![Stars](https://img.shields.io/github/stars/atiliodev/AdaptiveUISystem?style=social)](https://github.com/atiliodev/AdaptiveUISystem/stargazers)  
+
+
+🚀 **AdaptiveUISystem** é um sistema desenvolvido em C# para ajudar na criação de interfaces de usuário adaptativas usando. 
 O objetivo é oferecer uma base modular que facilite a construção de UIs responsivas e reutilizáveis, acelerando o processo de desenvolvimento e mantendo boas práticas de organização.
 
 
-📂 Estrutura do Projeto
+## 📂 Estrutura do Projeto
 
 Prefabs/ → Componentes de UI prontos para reutilização.
 
@@ -12,7 +19,7 @@ Scenes/ → Exemplos e templates de cenários configuráveis.
 
 Scripts/ → Lógica principal, controladores e utilitários para a adaptação da interface.
 
-⚙️ Como Usar
+## ⚙️ Como Usar
 
 Clone o repositório:
 
@@ -26,7 +33,7 @@ Abra as Scenes de exemplo para explorar a configuração.
 Utilize os Prefabs e adapte os Scripts de acordo com a necessidade do seu projeto.
 
 
-🤝 Contribuição
+## 🤝 Contribuição
 
 Contribuições são bem-vindas! Você pode:
 
@@ -36,7 +43,9 @@ Enviar pull requests com novas funcionalidades ou correções.
 
 Compartilhar ideias para evolução do sistema.
 
-📄 Licença
 
-Este projeto está licenciado sob a MIT License
+## 📄 Licença  
+
+Este projeto está licenciado sob a **MIT License** – veja o arquivo [LICENSE](LICENSE) para mais detalhes.  
+ 
 
