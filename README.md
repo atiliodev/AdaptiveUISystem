@@ -47,5 +47,17 @@ Compartilhar ideias para evolução do sistema.
 ## 📄 Licença  
 
 Este projeto está licenciado sob a **MIT License** – veja o arquivo [LICENSE](LICENSE) para mais detalhes.  
+
+
+## ✒️ Author  
+
+**Atilio Dev** – *Full Stack & Game Developer*  
+
+- GitHub: [@atiliodev](https://github.com/atiliodev) 💻  
+- YouTube: [Atilio Dev Channel](https://www.youtube.com/@atilio_dev) 🎥  
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/atiliodev) 🔗  
  
+
+> “Building simple, functional, and scalable solutions.” 🚀
+
 
